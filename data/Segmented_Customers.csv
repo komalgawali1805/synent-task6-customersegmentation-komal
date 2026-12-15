@@ -1,0 +1,201 @@
+gender,age,annual_income,spending_score,age_group,cluster,segment
+Male,19,15,39,Young Adults,4,Budget-Conscious Customers
+Male,21,15,81,Young Adults,2,Enthusiastic Shoppers
+Female,20,16,6,Young Adults,4,Budget-Conscious Customers
+Female,23,16,77,Young Adults,2,Enthusiastic Shoppers
+Female,31,17,40,Adults,4,Budget-Conscious Customers
+Female,22,17,76,Young Adults,2,Enthusiastic Shoppers
+Female,35,18,6,Adults,4,Budget-Conscious Customers
+Female,23,18,94,Young Adults,2,Enthusiastic Shoppers
+Male,64,19,3,Older Adults,4,Budget-Conscious Customers
+Female,30,19,72,Adults,2,Enthusiastic Shoppers
+Male,67,19,14,Seniors,4,Budget-Conscious Customers
+Female,35,19,99,Adults,2,Enthusiastic Shoppers
+Female,58,20,15,Older Adults,4,Budget-Conscious Customers
+Female,24,20,77,Young Adults,2,Enthusiastic Shoppers
+Male,37,20,13,Middle Aged,4,Budget-Conscious Customers
+Male,22,20,79,Young Adults,2,Enthusiastic Shoppers
+Female,35,21,35,Adults,4,Budget-Conscious Customers
+Male,20,21,66,Young Adults,2,Enthusiastic Shoppers
+Male,52,23,29,Older Adults,4,Budget-Conscious Customers
+Female,35,23,98,Adults,2,Enthusiastic Shoppers
+Male,35,24,35,Adults,4,Budget-Conscious Customers
+Male,25,24,73,Young Adults,2,Enthusiastic Shoppers
+Female,46,25,5,Middle Aged,4,Budget-Conscious Customers
+Male,31,25,73,Adults,2,Enthusiastic Shoppers
+Female,54,28,14,Older Adults,4,Budget-Conscious Customers
+Male,29,28,82,Adults,2,Enthusiastic Shoppers
+Female,45,28,32,Middle Aged,4,Budget-Conscious Customers
+Male,35,28,61,Adults,2,Enthusiastic Shoppers
+Female,40,29,31,Middle Aged,4,Budget-Conscious Customers
+Female,23,29,87,Young Adults,2,Enthusiastic Shoppers
+Male,60,30,4,Older Adults,4,Budget-Conscious Customers
+Female,21,30,73,Young Adults,2,Enthusiastic Shoppers
+Male,53,33,4,Older Adults,4,Budget-Conscious Customers
+Male,18,33,92,Young Adults,2,Enthusiastic Shoppers
+Female,49,33,14,Middle Aged,4,Budget-Conscious Customers
+Female,21,33,81,Young Adults,2,Enthusiastic Shoppers
+Female,42,34,17,Middle Aged,4,Budget-Conscious Customers
+Female,30,34,73,Adults,2,Enthusiastic Shoppers
+Female,36,37,26,Middle Aged,4,Budget-Conscious Customers
+Female,20,37,75,Young Adults,2,Enthusiastic Shoppers
+Female,65,38,35,Older Adults,4,Budget-Conscious Customers
+Male,24,38,92,Young Adults,2,Enthusiastic Shoppers
+Male,48,39,36,Middle Aged,4,Budget-Conscious Customers
+Female,31,39,61,Adults,0,Regular Customers
+Female,49,39,28,Middle Aged,4,Budget-Conscious Customers
+Female,24,39,65,Young Adults,2,Enthusiastic Shoppers
+Female,50,40,55,Middle Aged,0,Regular Customers
+Female,27,40,47,Adults,0,Regular Customers
+Female,29,40,42,Adults,0,Regular Customers
+Female,31,40,42,Adults,0,Regular Customers
+Female,49,42,52,Middle Aged,0,Regular Customers
+Male,33,42,60,Adults,0,Regular Customers
+Female,31,43,54,Adults,0,Regular Customers
+Male,59,43,60,Older Adults,0,Regular Customers
+Female,50,43,45,Middle Aged,0,Regular Customers
+Male,47,43,41,Middle Aged,0,Regular Customers
+Female,51,44,50,Older Adults,0,Regular Customers
+Male,69,44,46,Seniors,0,Regular Customers
+Female,27,46,51,Adults,0,Regular Customers
+Male,53,46,46,Older Adults,0,Regular Customers
+Male,70,46,56,Seniors,0,Regular Customers
+Male,19,46,55,Young Adults,0,Regular Customers
+Female,67,47,52,Seniors,0,Regular Customers
+Female,54,47,59,Older Adults,0,Regular Customers
+Male,63,48,51,Older Adults,0,Regular Customers
+Male,18,48,59,Young Adults,0,Regular Customers
+Female,43,48,50,Middle Aged,0,Regular Customers
+Female,68,48,48,Seniors,0,Regular Customers
+Male,19,48,59,Young Adults,0,Regular Customers
+Female,32,48,47,Adults,0,Regular Customers
+Male,70,49,55,Seniors,0,Regular Customers
+Female,47,49,42,Middle Aged,0,Regular Customers
+Female,60,50,49,Older Adults,0,Regular Customers
+Female,60,50,56,Older Adults,0,Regular Customers
+Male,59,54,47,Older Adults,0,Regular Customers
+Male,26,54,54,Adults,0,Regular Customers
+Female,45,54,53,Middle Aged,0,Regular Customers
+Male,40,54,48,Middle Aged,0,Regular Customers
+Female,23,54,52,Young Adults,0,Regular Customers
+Female,49,54,42,Middle Aged,0,Regular Customers
+Male,57,54,51,Older Adults,0,Regular Customers
+Male,38,54,55,Middle Aged,0,Regular Customers
+Male,67,54,41,Seniors,0,Regular Customers
+Female,46,54,44,Middle Aged,0,Regular Customers
+Female,21,54,57,Young Adults,0,Regular Customers
+Male,48,54,46,Middle Aged,0,Regular Customers
+Female,55,57,58,Older Adults,0,Regular Customers
+Female,22,57,55,Young Adults,0,Regular Customers
+Female,34,58,60,Adults,0,Regular Customers
+Female,50,58,46,Middle Aged,0,Regular Customers
+Female,68,59,55,Seniors,0,Regular Customers
+Male,18,59,41,Young Adults,0,Regular Customers
+Male,48,60,49,Middle Aged,0,Regular Customers
+Female,40,60,40,Middle Aged,0,Regular Customers
+Female,32,60,42,Adults,0,Regular Customers
+Male,24,60,52,Young Adults,0,Regular Customers
+Female,47,60,47,Middle Aged,0,Regular Customers
+Female,27,60,50,Adults,0,Regular Customers
+Male,48,61,42,Middle Aged,0,Regular Customers
+Male,20,61,49,Young Adults,0,Regular Customers
+Female,23,62,41,Young Adults,0,Regular Customers
+Female,49,62,48,Middle Aged,0,Regular Customers
+Male,67,62,59,Seniors,0,Regular Customers
+Male,26,62,55,Adults,0,Regular Customers
+Male,49,62,56,Middle Aged,0,Regular Customers
+Female,21,62,42,Young Adults,0,Regular Customers
+Female,66,63,50,Seniors,0,Regular Customers
+Male,54,63,46,Older Adults,0,Regular Customers
+Male,68,63,43,Seniors,0,Regular Customers
+Male,66,63,48,Seniors,0,Regular Customers
+Male,65,63,52,Older Adults,0,Regular Customers
+Female,19,63,54,Young Adults,0,Regular Customers
+Female,38,64,42,Middle Aged,0,Regular Customers
+Male,19,64,46,Young Adults,0,Regular Customers
+Female,18,65,48,Young Adults,0,Regular Customers
+Female,19,65,50,Young Adults,0,Regular Customers
+Female,63,65,43,Older Adults,0,Regular Customers
+Female,49,65,59,Middle Aged,0,Regular Customers
+Female,51,67,43,Older Adults,0,Regular Customers
+Female,50,67,57,Middle Aged,0,Regular Customers
+Male,27,67,56,Adults,0,Regular Customers
+Female,38,67,40,Middle Aged,0,Regular Customers
+Female,40,69,58,Middle Aged,0,Regular Customers
+Male,39,69,91,Middle Aged,1,Premium Customers
+Female,23,70,29,Young Adults,3,Potential Customers
+Female,31,70,77,Adults,1,Premium Customers
+Male,43,71,35,Middle Aged,0,Regular Customers
+Male,40,71,95,Middle Aged,1,Premium Customers
+Male,59,71,11,Older Adults,3,Potential Customers
+Male,38,71,75,Middle Aged,1,Premium Customers
+Male,47,71,9,Middle Aged,3,Potential Customers
+Male,39,71,75,Middle Aged,1,Premium Customers
+Female,25,72,34,Young Adults,0,Regular Customers
+Female,31,72,71,Adults,1,Premium Customers
+Male,20,73,5,Young Adults,3,Potential Customers
+Female,29,73,88,Adults,1,Premium Customers
+Female,44,73,7,Middle Aged,3,Potential Customers
+Male,32,73,73,Adults,1,Premium Customers
+Male,19,74,10,Young Adults,3,Potential Customers
+Female,35,74,72,Adults,1,Premium Customers
+Female,57,75,5,Older Adults,3,Potential Customers
+Male,32,75,93,Adults,1,Premium Customers
+Female,28,76,40,Adults,0,Regular Customers
+Female,32,76,87,Adults,1,Premium Customers
+Male,25,77,12,Young Adults,3,Potential Customers
+Male,28,77,97,Adults,1,Premium Customers
+Male,48,77,36,Middle Aged,3,Potential Customers
+Female,32,77,74,Adults,1,Premium Customers
+Female,34,78,22,Adults,3,Potential Customers
+Male,34,78,90,Adults,1,Premium Customers
+Male,43,78,17,Middle Aged,3,Potential Customers
+Male,39,78,88,Middle Aged,1,Premium Customers
+Female,44,78,20,Middle Aged,3,Potential Customers
+Female,38,78,76,Middle Aged,1,Premium Customers
+Female,47,78,16,Middle Aged,3,Potential Customers
+Female,27,78,89,Adults,1,Premium Customers
+Male,37,78,1,Middle Aged,3,Potential Customers
+Female,30,78,78,Adults,1,Premium Customers
+Male,34,78,1,Adults,3,Potential Customers
+Female,30,78,73,Adults,1,Premium Customers
+Female,56,79,35,Older Adults,3,Potential Customers
+Female,29,79,83,Adults,1,Premium Customers
+Male,19,81,5,Young Adults,3,Potential Customers
+Female,31,81,93,Adults,1,Premium Customers
+Male,50,85,26,Middle Aged,3,Potential Customers
+Female,36,85,75,Middle Aged,1,Premium Customers
+Male,42,86,20,Middle Aged,3,Potential Customers
+Female,33,86,95,Adults,1,Premium Customers
+Female,36,87,27,Middle Aged,3,Potential Customers
+Male,32,87,63,Adults,1,Premium Customers
+Male,40,87,13,Middle Aged,3,Potential Customers
+Male,28,87,75,Adults,1,Premium Customers
+Male,36,87,10,Middle Aged,3,Potential Customers
+Male,36,87,92,Middle Aged,1,Premium Customers
+Female,52,88,13,Older Adults,3,Potential Customers
+Female,30,88,86,Adults,1,Premium Customers
+Male,58,88,15,Older Adults,3,Potential Customers
+Male,27,88,69,Adults,1,Premium Customers
+Male,59,93,14,Older Adults,3,Potential Customers
+Male,35,93,90,Adults,1,Premium Customers
+Female,37,97,32,Middle Aged,3,Potential Customers
+Female,32,97,86,Adults,1,Premium Customers
+Male,46,98,15,Middle Aged,3,Potential Customers
+Female,29,98,88,Adults,1,Premium Customers
+Female,41,99,39,Middle Aged,3,Potential Customers
+Male,30,99,97,Adults,1,Premium Customers
+Female,54,101,24,Older Adults,3,Potential Customers
+Male,28,101,68,Adults,1,Premium Customers
+Female,41,103,17,Middle Aged,3,Potential Customers
+Female,36,103,85,Middle Aged,1,Premium Customers
+Female,34,103,23,Adults,3,Potential Customers
+Female,32,103,69,Adults,1,Premium Customers
+Male,33,113,8,Adults,3,Potential Customers
+Female,38,113,91,Middle Aged,1,Premium Customers
+Female,47,120,16,Middle Aged,3,Potential Customers
+Female,35,120,79,Adults,1,Premium Customers
+Female,45,126,28,Middle Aged,3,Potential Customers
+Male,32,126,74,Adults,1,Premium Customers
+Male,32,137,18,Adults,3,Potential Customers
+Male,30,137,83,Adults,1,Premium Customers
